@@ -1,4 +1,4 @@
-这是一篇关于自动做市策略的介绍
+# 这是一篇关于自动做市策略的介绍
 
 ## 策略绩效
 
@@ -9,5 +9,9 @@ Market breadth measures the imbalance between the number of advancing and declin
 
 Breadth（市场广度指标）衡量了在某一时刻市场中上涨和下跌标的数量之间的不平衡关系。 Breadth通常指上涨标的占市场标的总数的百分比。 一般来说，大盘中多数上涨时投资者对价格上涨的确信程度会增加，就像成交量确认价格一样。然而当大盘指数上涨但是大部分标的却在下跌时，这将会使得人们对上涨趋势的确信程度产生怀疑
 
+### Trend
+Most trends are supported by the fl ow of investor funds. While this causes short-term noise, it also delivers the long-term trends. As trends become clearer to the general public, additional money fl ows in to continue the trend.
+
+大多数趋势都受到投资者资金流动的支持。 虽然这会导致短期噪音，但它也提供了长期趋势。 随着趋势对公众变得更加清晰，更多的资金流入以延续这一趋势。
 
 
