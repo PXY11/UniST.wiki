@@ -19,9 +19,14 @@ Most trends are supported by the fl ow of investor funds. While this causes shor
 ## 长历史均线\波动率数据统计
 
 ## 持有品种选择方案
+
 ### 市场上涨，波动率水平低
 持有BTC/ETH币对，捕捉市场上涨趋势
 ### 市场下跌，波动率水平低
 持有ETH/USDC币对，做空ETH
 ### 市场下跌，波动率水平高
 持有USDC/USDT币对，避险
+
+## 建池边界设置
+
+## 投资Yin的优势
