@@ -14,4 +14,14 @@ Most trends are supported by the fl ow of investor funds. While this causes shor
 
 大多数趋势都受到投资者资金流动的支持。 虽然这会导致短期噪音，但它也提供了长期趋势。 随着趋势对公众变得更加清晰，更多的资金流入以延续这一趋势。
 
+### Volatility
 
+## 长历史均线\波动率数据统计
+
+## 持有品种选择方案
+### 市场上涨，波动率水平低
+持有BTC/ETH币对，捕捉市场上涨趋势
+### 市场下跌，波动率水平低
+持有ETH/USDC币对，做空ETH
+### 市场下跌，波动率水平高
+持有USDC/USDT币对，避险
